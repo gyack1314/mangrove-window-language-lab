@@ -1,0 +1,21 @@
+{
+  "offset": 5,
+  "events": [
+    {
+      "source": "readings",
+      "id": "x1",
+      "rev": 2,
+      "station": "A",
+      "event_time": 4,
+      "op": "remove"
+    },
+    {
+      "source": "readings",
+      "id": "x2",
+      "rev": 1,
+      "station": "A",
+      "event_time": 10,
+      "level": 5
+    }
+  ]
+}

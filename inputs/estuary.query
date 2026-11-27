@@ -1,0 +1,9 @@
+VIEW sample_total KEY (sector, window)
+SELECT sector, window, SUM(level) AS level FROM readings ASOF affiliation ON station
+WINDOW size 10 WAIT 2 GROUP BY sector, window;
+VIEW spring_extent KEY (sector, window)
+SELECT sector, window, SUM(level) AS level FROM sample_total WHERE level > 2
+WINDOW size 20 WAIT 1 GROUP BY sector, window;
+VIEW independent_station KEY (station, window)
+SELECT station, window, COUNT(level) FROM readings
+WINDOW size 10 WAIT 0 GROUP BY station, window;

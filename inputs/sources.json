@@ -1,0 +1,18 @@
+{
+  "readings": {
+    "bounded_time": true
+  },
+  "affiliation": {
+    "bounded_time": true,
+    "key": [
+      "station",
+      "effective_from"
+    ]
+  },
+  "unofficial_mapping": {
+    "bounded_time": false
+  },
+  "consumer": {
+    "accepted_offset": 2
+  }
+}

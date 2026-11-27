@@ -1,0 +1,13 @@
+{
+  "offset": 6,
+  "events": [
+    {
+      "source": "affiliation",
+      "idle": true
+    },
+    {
+      "source": "readings",
+      "progress": 21
+    }
+  ]
+}

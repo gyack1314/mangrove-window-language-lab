@@ -1,0 +1,24 @@
+{
+  "offset": 3,
+  "events": [
+    {
+      "source": "affiliation",
+      "id": "map-a",
+      "rev": 2,
+      "station": "A",
+      "sector": "west",
+      "interval": [
+        0,
+        15
+      ]
+    },
+    {
+      "source": "readings",
+      "id": "x2",
+      "rev": 2,
+      "station": "A",
+      "event_time": 10,
+      "level": 7
+    }
+  ]
+}

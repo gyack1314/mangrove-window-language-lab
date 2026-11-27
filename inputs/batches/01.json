@@ -1,0 +1,43 @@
+{
+  "offset": 1,
+  "events": [
+    {
+      "source": "affiliation",
+      "id": "map-a",
+      "rev": 1,
+      "station": "A",
+      "sector": "east",
+      "interval": [
+        0,
+        15
+      ]
+    },
+    {
+      "source": "affiliation",
+      "id": "map-b",
+      "rev": 1,
+      "station": "A",
+      "sector": "north",
+      "interval": [
+        15,
+        40
+      ]
+    },
+    {
+      "source": "readings",
+      "id": "x1",
+      "rev": 1,
+      "station": "A",
+      "event_time": 4,
+      "level": 3
+    },
+    {
+      "source": "readings",
+      "id": "x2",
+      "rev": 1,
+      "station": "A",
+      "event_time": 10,
+      "level": 5
+    }
+  ]
+}

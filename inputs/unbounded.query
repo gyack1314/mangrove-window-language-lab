@@ -1,0 +1,2 @@
+VIEW total KEY (station)
+SELECT station, SUM(level) FROM readings ASOF unofficial_mapping ON station GROUP BY station FINAL;
